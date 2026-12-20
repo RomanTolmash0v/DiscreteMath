@@ -6,3 +6,4 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(minesweeper mineswinger_5_3.cpp)
+add_executable(checker checker_6_4.cpp)
