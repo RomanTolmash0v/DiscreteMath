@@ -2,3 +2,6 @@
 /resources
 hw?.pdf
 *.md
+/code/build
+settings.json
+debug.json
